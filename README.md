@@ -41,7 +41,7 @@ A entidade `Client` é mapeada para a tabela `tb_client` com os seguintes atribu
    ```
 2. Acesse a pasta do projeto:
    ```bash
-   cd seu-repositorio
+   cd ds-spring_professional-desafio-03-aula-03
    ```
 3. Execute a aplicação:
    ```bash
